@@ -1,0 +1,12 @@
+[
+  {
+    "site": "container",
+    "invocation": "2026-12-21",
+    "colour": "green",
+    "counts": {
+      "green": 10,
+      "yellow": 0,
+      "red": 0
+    }
+  }
+]
